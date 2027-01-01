@@ -14,6 +14,12 @@ A desktop assistant should not simply understand a familiar phrase. It should re
 
 **For voice and desktop automation developers:** When tuning multilingual command recognition, how do you separate recognition errors, intent errors and action latency? Which metrics have been most helpful in practice?
 
+### 1 January 2027 · JARVIS #02 — Measure the whole interaction, not just tokens per second
+
+An inference engine can generate text faster while still making the assistant slower to use. In isolated experiments on a resource-constrained desktop, we compared response quality, generation speed, and total elapsed time, including model switching. Some candidates improved generation throughput but lost accuracy on fresh evaluation tasks. They were not promoted. A narrower approach improved structured lookup tasks by using deterministic validation instead of asking the language model to guess.
+
+**For local AI developers:** How do you evaluate an optimization across fresh conversational prompts and structured tasks? Which latency measurements best predict the experience of a human user?
+
 ## Join the conversation
 
 - [Share feedback or ask a technical question](https://github.com/chingisxon/jarvis-devlog/issues)
